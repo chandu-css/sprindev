@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ff6ec7" />
+      <stop offset="100%" stop-color="#6d28d9" />
+    </linearGradient>
+    <style>
+      .brand{font:700 32px/1.1 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill:url(#g)}
+      .tag{font:400 12px/1.2 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill:#6b7280}
+    </style>
+  </defs>
+  <g>
+    <rect width="400" height="120" fill="none" />
+    <g transform="translate(20,18)">
+      <path d="M10 60 L30 40 L50 60 L30 20 Z" fill="#34d399" opacity="0.95" />
+      <g transform="translate(70,20)">
+        <text class="brand">SPRINDEV</text>
+        <text class="tag" y="28">The software of your thoughts</text>
+      </g>
+    </g>
+  </g>
+</svg>
