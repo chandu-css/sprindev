@@ -17,8 +17,8 @@ export async function POST(req: Request) {
 
     const data = await resend.emails.send({
       from: "Contact Form <onboarding@resend.dev>", // replace later with your domain
-      to: "chandracsse@gmail.com",
-      subject: `New message from ${name}`,
+      to: "dk951992@gmail.com",
+      subject: `Message to SprinDev from ${name}`,
       replyTo: email,
       html: `
         <div style="font-family: sans-serif; line-height: 1.5">
