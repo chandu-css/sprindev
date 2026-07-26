@@ -17,7 +17,7 @@ export async function POST(req: Request) {
 
     const data = await resend.emails.send({
       from: "Contact Form <onboarding@resend.dev>", // replace later with your domain
-      to: "dk951992@gmail.com",
+      to: "chandracsse@gmail.com",
       subject: `Message to SprinDev from ${name}`,
       replyTo: email,
       html: `
@@ -31,6 +31,18 @@ export async function POST(req: Request) {
         </div>
       `,
     });
+
+    if (data && typeof data === "object" && "error" in data && data.error) {
+      console.error("Resend API error", data.error);
+      return NextResponse.json(
+        {
+          success: false,
+          error: data.error.message || "Email failed to send",
+          details: data.error,
+        },
+        { status: data.error.statusCode || 500 }
+      );
+    }
 
     return NextResponse.json({ success: true, data });
   } catch (error) {
